@@ -1,0 +1,4 @@
+47.9
+I anneal tree and triangulation backbones, then move junctions and grow feeders according to demand and shortest-path traffic. A cable solver exchanges catchments and balances shared branches against bridge exposure.
+Sharing a stem between nearby routes and tightening it together with the surrounding lines saved the most track.
+It can fail where the incumbent has unusually complete coverage, direct service or redundancy for the observed population pattern.
